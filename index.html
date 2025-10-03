@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GenQR</title>
+  <link rel="icon" href="assets/logo.png" type="image/png">
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://unpkg.com/html5-qrcode"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <aside class="sidebar">
+      <div class="logo"><i class="bi bi-qr-code-scan"></i> GenQR</div>
+      <ul class="steps">
+        <li data-tab="generator"><i class="fa-solid fa-qrcode"></i> Generator</li>
+        <li data-tab="tutorial"><i class="fa-solid fa-circle-info"></i> Cara Pakai</li>
+      </ul>
+    </aside>
+
+    <main>
+      <div class="content" id="generator">
+        <h2>Generator GenQR</h2>
+        <p>Buat kode QR dari teks atau tautan.</p>
+        <div class="qr-box" id="qrcode">
+          <div class="corner tl"></div>
+          <div class="corner tr"></div>
+          <div class="corner bl"></div>
+          <div class="corner br"></div>
+        </div>
+        <input type="text" id="text" placeholder="Masukkan teks atau tautan...">
+        <div class="btn-row">
+          <button class="btn" id="generateBtn">Buat QR</button>
+          <button class="btn" id="downloadBtn" style="display:none;">Unduh QR</button>
+        </div>
+      </div>
+
+      <div class="content" id="tutorial">
+        <h2>Cara Pakai GenQR</h2>
+        <p>Langkah-langkah membuat dan mengunduh QR Code.</p>
+        <section class="steps-flow">
+          <div class="step-item">
+            <div class="step-icon"><i class="fa-solid fa-file-lines"></i></div>
+            <h3>1. Isi Konten</h3>
+            <p>Tulis teks atau tautan yang ingin kamu ubah menjadi QR Code.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-icon"><i class="fa-solid fa-qrcode"></i></div>
+            <h3>2. Generate</h3>
+            <p>QR Code akan dibuat otomatis sesuai isi kontenmu.</p>
+          </div>
+          <div class="step-item">
+            <div class="step-icon"><i class="fa-solid fa-download"></i></div>
+            <h3>3. Unduh QR</h3>
+            <p>Simpan QR Code dan gunakan sesuai kebutuhan.</p>
+          </div>
+        </section>
+      </div>
+
+      <div class="socials">
+        <a href="https://github.com/himmatulaliyah" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/hmtlaliyah" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://instagram.com/hmtlaliyah" target="_blank"><i class="fab fa-instagram"></i></a>
+      </div>
+    </main>
+  </div>
+
+  <footer class="footer">
+    <p>© 2025 GenQR — Himmatul Aliyah. Seluruh hak cipta dilindungi.</p>
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
